@@ -1,0 +1,8 @@
+numpy
+scipy
+numba
+atplotlib
+plotly
+pandas
+tqdm
+joblib
